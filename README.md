@@ -1,31 +1,28 @@
-<h1 align="left">Network Infrastructure Engineer Hub 🌐</h1>
+<h1 align="left">Welcome to my profile!</h1>
 
 ###
 
-<p align="left"> My name is Denis Martinez emerging network infrastructure engineer focused on building and troubleshooting reliable infrastructure from the ground up.</p>
+<p align="left">IT Infrastructure professional focused on Linux system administration. I enjoyed building, breaking, troubleshooting, and understanding systems from the ground up.</p>
 
 ###
 
-<h2 align="left">About me</h2>
+<h2 align="left">Technologies</h2>
 
 ###
 
-<p align="left">What I am working on: building hands-on labs in VLANs, OSPF, redudancy and fallover simulations. <br> Studying for CCNA while going deep on networking fundamentals. <br> Targeting roles in Data Center Operations and Network Engineer.</p>
+<p align="left">Operating Systems: Linux, Ubuntu Server, Windows, macOS</p>
 
 ###
 
-<h2 align="left">Skills & Tools<br>Network Protocols: TCP/IP, VLAN, OSPF, DHCP, DNS, NAT. <br> Cisco IOS Analysis, Wireshark, Linux, Windows, MacOS</h2>
+<p align="left">Networking: TCP/IP, DNS, DHCP, VLANs, WireGuard, SSH</p>
 
 ###
 
-<h2 align="left">Socials</h2>
+<p align="left">Tools: VirutalBox, Wireshark, Microsoft 365, Google Workspace
+
+<h2 align="left">Current Focus</h2>
 
 ###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/denisomartinez/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-</div>
+<p align="left">Developing hands-on Linux infrastructure projects, improving my understanding of operating systems, and documenting real-world troubleshooting scenarios.
 
 ###
